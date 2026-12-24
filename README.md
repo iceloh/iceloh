@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Marcelo!
 
-Welcome to my GitHub profile! I'm a Data Science and Analytics Engineering enthusiast with a solid background in marketing.
+Welcome to my GitHub profile! I'm a AI Product Engineer with a solid background in marketing.
 
 ## 🛠️ Skills
 
